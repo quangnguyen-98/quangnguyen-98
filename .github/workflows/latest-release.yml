@@ -19,7 +19,7 @@ jobs:
         with:
           feed_list: "https://github.com/underdesklabs/gloam/releases.atom"
           max_post_count: 3
-          template: "- [$title]($url) · $date"
+          template: "$newline- [$title]($url) · $date"
           date_format: "mmm d, yyyy"
           comment_tag_name: GLOAM-RELEASES
           commit_message: "Update the latest Gloam releases"
