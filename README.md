@@ -70,10 +70,12 @@
 
 ## Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-3d-contrib/profile-night-green.svg">
-  <img alt="3D view of my contribution graph over the last year" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-3d-contrib/profile-green-animate.svg">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-3d-contrib/profile-night-rainbow.svg">
+    <img alt="3D view of my contribution graph over the last year" width="640" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-3d-contrib/profile-green.svg">
+  </picture>
+</p>
 
 ## Say hello
 
