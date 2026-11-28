@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://underdesklabs.com"><img alt="Underdesk Labs" src="https://img.shields.io/badge/Underdesk%20Labs-underdesklabs.com-0F4C48?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/quangnguyen4298/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Quang%20Nguyen-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <img alt="Profile visitors" src="https://visitor-badge.laobi.icu/badge?page_id=quangnguyen-98&left_color=555555&right_color=0F4C48&left_text=visitors">
 </p>
 
 ## What I'm building
