@@ -14,14 +14,21 @@
 
 | Project | About |
 |---|---|
-| 🌙 [**Gloam**](https://github.com/underdesklabs/gloam) | A free, open-source macOS menu bar app that keeps a MacBook awake with the lid closed. Swift and SwiftUI, with a tested core. [Website](https://underdesklabs.com/gloam/) |
+| 🌙 [**Gloam**](https://github.com/underdesklabs/gloam) | A free, open-source macOS menu bar app that keeps a MacBook awake with the lid closed. Swift and SwiftUI, with a tested core. [Website](https://underdesklabs.com/gloam/)<br><a href="https://github.com/underdesklabs/gloam/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/underdesklabs/gloam?include_prereleases&style=flat-square&color=0F4C48"></a> <a href="https://github.com/underdesklabs/gloam/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-0F4C48?style=flat-square"></a> <img alt="macOS 13 or later, Apple silicon" src="https://img.shields.io/badge/macOS-13%2B%20%C2%B7%20Apple%20silicon-303336?style=flat-square"> |
 | 🎪 [**Flingus Circus**](https://underdesklabs.com/flingus-circus/) | A mobile game made with Godot, in development. |
+| 🍎 [**mac-backup**](https://github.com/quangnguyen-98/mac-backup) | Three-step automated Mac setup: apps and tools, the Fish shell, then IDEs. |
 
 ## Background
 
 - **Full-stack:** web and mobile apps with their APIs (TypeScript, Node.js and NestJS, React and Next.js, Android).
 - **Infrastructure:** cloud setups on AWS and Azure, with infrastructure as code.
 - **Now:** one-person studio, shipping small products end to end: design, code, release and operations.
+
+## What I care about
+
+- **Small, focused products.** Each one does one thing well.
+- **Fair to the people who use them.** No dark patterns, and nothing is collected that is not needed.
+- **Built to last.** Tested before release, with stable addresses for support and privacy pages.
 
 ## Tools I work with
 
@@ -32,9 +39,36 @@
   </picture>
 </p>
 
+## GitHub at a glance
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github_dark/0-profile-details.svg">
+    <img alt="Profile details" height="190" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/0-profile-details.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github_dark/1-repos-per-language.svg">
+    <img alt="Repositories per language" height="190" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/1-repos-per-language.svg">
+  </picture>
+</p>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github_dark/2-most-commit-language.svg">
+    <img alt="Most used languages by commits" height="190" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/2-most-commit-language.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github_dark/4-productive-time.svg">
+    <img alt="When I commit during the day" height="190" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/4-productive-time.svg">
+  </picture>
+</p>
+
 ## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/github-snake-dark.svg">
   <img alt="Contribution graph as a snake eating the dots" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/github-snake.svg">
 </picture>
+
+## Say hello
+
+Work on **Underdesk Labs** products or a collaboration: [underdesklabs.com](https://underdesklabs.com/#contact) · [LinkedIn](https://www.linkedin.com/in/quangnguyen4298/)

@@ -39,3 +39,22 @@ jobs:
           git add .
           git commit -q -m "Update profile visuals"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output
+
+  cards:
+    needs: snake
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # The snake job just rebuilt the `output` branch; the cards are added on top of it.
+      - uses: actions/checkout@v7
+        with:
+          ref: output
+
+      - name: Generate the profile summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: output
+          TIME_ZONE: Asia/Ho_Chi_Minh
