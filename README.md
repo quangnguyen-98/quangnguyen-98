@@ -44,21 +44,21 @@
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github_dark/0-profile-details.svg">
-    <img alt="Profile details" height="190" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/0-profile-details.svg">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github_dark/1-repos-per-language.svg">
-    <img alt="Repositories per language" height="190" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/1-repos-per-language.svg">
+    <img alt="Profile details" width="100%" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/0-profile-details.svg">
   </picture>
 </p>
 <p>
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github_dark/1-repos-per-language.svg">
+    <img alt="Repositories per language" width="32%" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/1-repos-per-language.svg">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github_dark/2-most-commit-language.svg">
-    <img alt="Most used languages by commits" height="190" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/2-most-commit-language.svg">
+    <img alt="Most used languages by commits" width="32%" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/2-most-commit-language.svg">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github_dark/4-productive-time.svg">
-    <img alt="When I commit during the day" height="190" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/4-productive-time.svg">
+    <img alt="When I commit during the day" width="32%" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-summary-card-output/github/4-productive-time.svg">
   </picture>
 </p>
 
