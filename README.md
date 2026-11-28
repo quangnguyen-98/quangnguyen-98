@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://underdesklabs.com"><img alt="Underdesk Labs" src="https://img.shields.io/badge/Underdesk%20Labs-underdesklabs.com-0F4C48?style=flat"></a>
+  <a href="https://quangnguyen-98.github.io"><img alt="Personal website" src="https://img.shields.io/badge/Website-quangnguyen--98.github.io-3B5BDB?style=flat"></a>
   <a href="https://www.linkedin.com/in/quangnguyen4298/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Quang%20Nguyen-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
   <img alt="Profile visitors" src="https://visitor-badge.laobi.icu/badge?page_id=quangnguyen-98&left_color=%23555555&right_color=%230F4C48&left_text=visitors">
 </p>
@@ -26,9 +27,10 @@
 
 ## Background
 
-- **Full-stack:** web and mobile apps with their APIs (TypeScript, Node.js and NestJS, React and Next.js, Android).
-- **Infrastructure:** cloud setups on AWS and Azure, with infrastructure as code.
-- **Now:** one-person studio, shipping small products end to end: design, code, release and operations.
+- **Full-stack:** web, backend and payment systems end to end with TypeScript, Go and Python (React, Next.js, Vue, NestJS, Django).
+- **Domains:** payments and POS, energy and IoT, CRM, built as microservices, serverless and event-driven systems.
+- **Infrastructure:** AWS and Azure with Terraform and CDK, observability with OpenTelemetry and Grafana.
+- **Now:** a one-person studio next to my day job, shipping small products end to end: design, code, release and operations.
 
 ## What I care about
 
@@ -40,8 +42,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnodejs%2Cnestjs%2Creact%2Cnextjs%2Candroidstudio%2Caws%2Cazure%2Cterraform%2Cdocker%2Cfirebase%2Cswift%2Cgodot%2Ccloudflare&theme=dark">
-    <img alt="TypeScript, Node.js, NestJS, React, Next.js, Android Studio, AWS, Azure, Terraform, Docker, Firebase, Swift, Godot, Cloudflare" src="https://skillicons.dev/icons?i=ts%2Cnodejs%2Cnestjs%2Creact%2Cnextjs%2Candroidstudio%2Caws%2Cazure%2Cterraform%2Cdocker%2Cfirebase%2Cswift%2Cgodot%2Ccloudflare&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cgo%2Cpy%2Cnodejs%2Cnestjs%2Creact%2Cnextjs%2Cvue%2Cpostgres%2Credis%2Cmongodb%2Caws%2Cazure%2Cterraform%2Cdocker%2Ckotlin%2Cswift%2Cgodot&theme=dark">
+    <img alt="TypeScript, Go, Python, Node.js, NestJS, React, Next.js, Vue, PostgreSQL, Redis, MongoDB, AWS, Azure, Terraform, Docker, Kotlin, Swift, Godot" src="https://skillicons.dev/icons?i=ts%2Cgo%2Cpy%2Cnodejs%2Cnestjs%2Creact%2Cnextjs%2Cvue%2Cpostgres%2Credis%2Cmongodb%2Caws%2Cazure%2Cterraform%2Cdocker%2Ckotlin%2Cswift%2Cgodot&theme=light">
   </picture>
 </p>
 
