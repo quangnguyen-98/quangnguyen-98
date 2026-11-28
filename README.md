@@ -1,14 +1,27 @@
-### Hi, I'm Quang Nguyen 🔥
+<h1 align="center">Hi, I'm Quang 👋</h1>
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=quangnguyen-98)
-[![Linkedin Badge](https://img.shields.io/badge/Quang%20Nguyen-blue?style=social&logo=Linkedin&logoColor=blue&link=https://www.linkedin.com/in/quangnguyen4298/)](https://www.linkedin.com/in/quangnguyen4298/)
+<p align="center">
+  Android and web developer in Vietnam.<br>
+  I build small, carefully made apps and games as <a href="https://underdesklabs.com"><b>Underdesk Labs</b></a>.
+</p>
 
-![Quang Nguyen's github stats](https://github-readme-stats.vercel.app/api?username=quangnguyen-98&show_icons=true&theme=onedark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=quangnguyen-98&layout=compact&theme=onedark)
+<p align="center">
+  <a href="https://underdesklabs.com"><img alt="Underdesk Labs" src="https://img.shields.io/badge/Underdesk%20Labs-underdesklabs.com-0F4C48?style=flat-square"></a>
+  <a href="https://www.linkedin.com/in/quangnguyen4298/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Quang%20Nguyen-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+</p>
 
-<a href="https://app.daily.dev/quangnguyen98"><img src="https://api.daily.dev/devcards/b7883e8c9d414a748f5ddb841b9caaab.png?r=gq5" width="400" alt="Quang Nguyen's Dev Card"/></a>
+## What I'm building
 
-### Fall in love with:
+| | |
+|---|---|
+| 🌙 [**Gloam**](https://github.com/underdesklabs/gloam) | A free, open-source macOS menu bar app that keeps a MacBook awake with the lid closed. Swift and SwiftUI, with a tested core. [Website](https://underdesklabs.com/gloam/) |
+| 🎪 [**Flingus Circus**](https://underdesklabs.com/flingus-circus/) | A mobile game made with Godot, in development. |
 
-[![My Skills](https://skills.thijs.gg/icons?i=nodejs,expressjs,nestjs,react,nextjs,js,ts,dynamodb,mysql,mongo,aws,docker,firebase,linux&theme=dark)](https://skills.thijs.gg)
-<br />
+## Tools I work with
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,aws,docker,firebase,androidstudio,swift,godot,cloudflare&theme=dark">
+    <img alt="TypeScript, Node.js, NestJS, React, Next.js, AWS, Docker, Firebase, Android Studio, Swift, Godot, Cloudflare" src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,aws,docker,firebase,androidstudio,swift,godot,cloudflare&theme=light">
+  </picture>
+</p>
