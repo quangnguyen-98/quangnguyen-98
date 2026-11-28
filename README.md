@@ -12,7 +12,7 @@
 
 ## What I'm building
 
-| | |
+| Project | About |
 |---|---|
 | 🌙 [**Gloam**](https://github.com/underdesklabs/gloam) | A free, open-source macOS menu bar app that keeps a MacBook awake with the lid closed. Swift and SwiftUI, with a tested core. [Website](https://underdesklabs.com/gloam/) |
 | 🎪 [**Flingus Circus**](https://underdesklabs.com/flingus-circus/) | A mobile game made with Godot, in development. |
@@ -27,8 +27,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,androidstudio,aws,azure,terraform,docker,firebase,swift,godot,cloudflare&theme=dark">
-    <img alt="TypeScript, Node.js, NestJS, React, Next.js, Android Studio, AWS, Azure, Terraform, Docker, Firebase, Swift, Godot, Cloudflare" src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,androidstudio,aws,azure,terraform,docker,firebase,swift,godot,cloudflare&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnodejs%2Cnestjs%2Creact%2Cnextjs%2Candroidstudio%2Caws%2Cazure%2Cterraform%2Cdocker%2Cfirebase%2Cswift%2Cgodot%2Ccloudflare&theme=dark">
+    <img alt="TypeScript, Node.js, NestJS, React, Next.js, Android Studio, AWS, Azure, Terraform, Docker, Firebase, Swift, Godot, Cloudflare" src="https://skillicons.dev/icons?i=ts%2Cnodejs%2Cnestjs%2Creact%2Cnextjs%2Candroidstudio%2Caws%2Cazure%2Cterraform%2Cdocker%2Cfirebase%2Cswift%2Cgodot%2Ccloudflare&theme=light">
   </picture>
 </p>
 
