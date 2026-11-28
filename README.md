@@ -6,16 +6,16 @@
 </p>
 
 <p align="center">
-  <a href="https://underdesklabs.com"><img alt="Underdesk Labs" src="https://img.shields.io/badge/Underdesk%20Labs-underdesklabs.com-0F4C48?style=flat-square"></a>
-  <a href="https://www.linkedin.com/in/quangnguyen4298/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Quang%20Nguyen-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <img alt="Profile visitors" src="https://visitor-badge.laobi.icu/badge?page_id=quangnguyen-98&left_color=555555&right_color=0F4C48&left_text=visitors">
+  <a href="https://underdesklabs.com"><img alt="Underdesk Labs" src="https://img.shields.io/badge/Underdesk%20Labs-underdesklabs.com-0F4C48?style=flat"></a>
+  <a href="https://www.linkedin.com/in/quangnguyen4298/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Quang%20Nguyen-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
+  <img alt="Profile visitors" src="https://visitor-badge.laobi.icu/badge?page_id=quangnguyen-98&left_color=%23555555&right_color=%230F4C48&left_text=visitors">
 </p>
 
 ## What I'm building
 
 | Project | About |
 |---|---|
-| 🌙 [**Gloam**](https://github.com/underdesklabs/gloam) | A free, open-source macOS menu bar app that keeps a MacBook awake with the lid closed. Swift and SwiftUI, with a tested core. [Website](https://underdesklabs.com/gloam/)<br><a href="https://github.com/underdesklabs/gloam/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/underdesklabs/gloam?include_prereleases&style=flat-square&color=0F4C48"></a> <a href="https://github.com/underdesklabs/gloam/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-0F4C48?style=flat-square"></a> <img alt="macOS 13 or later, Apple silicon" src="https://img.shields.io/badge/macOS-13%2B%20%C2%B7%20Apple%20silicon-303336?style=flat-square"> |
+| 🌙 [**Gloam**](https://github.com/underdesklabs/gloam) | A free, open-source macOS menu bar app that keeps a MacBook awake with the lid closed. Swift and SwiftUI, with a tested core. [Website](https://underdesklabs.com/gloam/)<br><a href="https://github.com/underdesklabs/gloam/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/underdesklabs/gloam?include_prereleases&style=flat&color=0F4C48"></a> <a href="https://github.com/underdesklabs/gloam/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-0F4C48?style=flat"></a> <img alt="macOS 13 or later, Apple silicon" src="https://img.shields.io/badge/macOS-13%2B%20%C2%B7%20Apple%20silicon-303336?style=flat"> |
 | 🎪 [**Flingus Circus**](https://underdesklabs.com/flingus-circus/) | A mobile game made with Godot, in development. |
 | 🍎 [**mac-backup**](https://github.com/quangnguyen-98/mac-backup) | Three-step automated Mac setup: apps and tools, the Fish shell, then IDEs. |
 
