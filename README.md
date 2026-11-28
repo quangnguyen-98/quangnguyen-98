@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Quang 👋</h1>
 
 <p align="center">
-  Android and web developer in Vietnam.<br>
-  I build small, carefully made apps and games as <a href="https://underdesklabs.com"><b>Underdesk Labs</b></a>.
+  Full-stack developer in Vietnam with about six years of experience across web, mobile and cloud infrastructure.<br>
+  Today I build small, carefully made apps and games as <a href="https://underdesklabs.com"><b>Underdesk Labs</b></a>.
 </p>
 
 <p align="center">
@@ -17,11 +17,24 @@
 | 🌙 [**Gloam**](https://github.com/underdesklabs/gloam) | A free, open-source macOS menu bar app that keeps a MacBook awake with the lid closed. Swift and SwiftUI, with a tested core. [Website](https://underdesklabs.com/gloam/) |
 | 🎪 [**Flingus Circus**](https://underdesklabs.com/flingus-circus/) | A mobile game made with Godot, in development. |
 
+## Background
+
+- **Full-stack:** web and mobile apps with their APIs (TypeScript, Node.js and NestJS, React and Next.js, Android).
+- **Infrastructure:** cloud setups on AWS and Azure, with infrastructure as code.
+- **Now:** one-person studio, shipping small products end to end: design, code, release and operations.
+
 ## Tools I work with
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,aws,docker,firebase,androidstudio,swift,godot,cloudflare&theme=dark">
-    <img alt="TypeScript, Node.js, NestJS, React, Next.js, AWS, Docker, Firebase, Android Studio, Swift, Godot, Cloudflare" src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,aws,docker,firebase,androidstudio,swift,godot,cloudflare&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,androidstudio,aws,azure,terraform,docker,firebase,swift,godot,cloudflare&theme=dark">
+    <img alt="TypeScript, Node.js, NestJS, React, Next.js, Android Studio, AWS, Azure, Terraform, Docker, Firebase, Swift, Godot, Cloudflare" src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,nextjs,androidstudio,aws,azure,terraform,docker,firebase,swift,godot,cloudflare&theme=light">
   </picture>
 </p>
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/github-snake-dark.svg">
+  <img alt="Contribution graph as a snake eating the dots" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/github-snake.svg">
+</picture>
