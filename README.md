@@ -21,7 +21,8 @@
 
 ## Latest from Gloam
 
-<!-- GLOAM-RELEASES:START -->- [Gloam 0.1.0](https://github.com/underdesklabs/gloam/releases/tag/v0.1.0) · Nov 28, 2026<!-- GLOAM-RELEASES:END -->
+<!-- GLOAM-RELEASES:START -->
+- [Gloam 0.1.0](https://github.com/underdesklabs/gloam/releases/tag/v0.1.0) · Nov 28, 2026<!-- GLOAM-RELEASES:END -->
 
 ## Background
 
