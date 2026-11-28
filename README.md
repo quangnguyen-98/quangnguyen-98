@@ -19,6 +19,11 @@
 | 🎪 [**Flingus Circus**](https://underdesklabs.com/flingus-circus/) | A mobile game made with Godot, in development. |
 | 🍎 [**mac-backup**](https://github.com/quangnguyen-98/mac-backup) | Three-step automated Mac setup: apps and tools, the Fish shell, then IDEs. |
 
+## Latest from Gloam
+
+<!-- GLOAM-RELEASES:START -->
+<!-- GLOAM-RELEASES:END -->
+
 ## Background
 
 - **Full-stack:** web and mobile apps with their APIs (TypeScript, Node.js and NestJS, React and Next.js, Android).
@@ -66,8 +71,8 @@
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/github-snake-dark.svg">
-  <img alt="Contribution graph as a snake eating the dots" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-3d-contrib/profile-night-green.svg">
+  <img alt="3D view of my contribution graph over the last year" src="https://raw.githubusercontent.com/quangnguyen-98/quangnguyen-98/output/profile-3d-contrib/profile-green-animate.svg">
 </picture>
 
 ## Say hello
