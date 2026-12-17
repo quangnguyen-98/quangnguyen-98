@@ -17,7 +17,9 @@
 | Project | About |
 |---|---|
 | 🌙 [**Gloam**](https://github.com/underdesklabs/gloam) | A free, open-source macOS menu bar app that keeps a MacBook awake with the lid closed. Swift and SwiftUI, with a tested core. [Website](https://underdesklabs.com/gloam/)<br><a href="https://github.com/underdesklabs/gloam/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/underdesklabs/gloam?include_prereleases&style=flat&color=0F4C48"></a> <a href="https://github.com/underdesklabs/gloam/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-0F4C48?style=flat"></a> <img alt="macOS 13 or later, Apple silicon" src="https://img.shields.io/badge/macOS-13%2B%20%C2%B7%20Apple%20silicon-303336?style=flat"> |
-| 🎪 [**Flingus Circus**](https://underdesklabs.com/flingus-circus/) | A mobile game made with Godot, in development. |
+| ✨ [**Ziastro**](https://underdesklabs.com/ziastro/) | A Zi Wei Dou Shu birth-chart app built with Flutter, TypeScript and Supabase. |
+| 🎪 [**Flingus Circus**](https://underdesklabs.com/flingus-circus/) | An arcade mobile game made with Godot, in release review for iOS and Android. |
+| 🎮 [**godot-play-game-services**](https://github.com/underdesklabs/godot-play-game-services) | An open-source Godot 4.x plugin for Google Play Games Services on Android. |
 | 🍎 [**mac-backup**](https://github.com/quangnguyen-98/mac-backup) | Three-step automated Mac setup: apps and tools, the Fish shell, then IDEs. |
 
 ## Latest from Gloam
@@ -44,8 +46,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cgo%2Cpy%2Cnodejs%2Cnestjs%2Creact%2Cnextjs%2Cvue%2Cpostgres%2Credis%2Cmongodb%2Caws%2Cazure%2Cterraform%2Cdocker%2Ckotlin%2Cswift%2Cgodot&theme=dark">
-    <img alt="TypeScript, Go, Python, Node.js, NestJS, React, Next.js, Vue, PostgreSQL, Redis, MongoDB, AWS, Azure, Terraform, Docker, Kotlin, Swift, Godot" src="https://skillicons.dev/icons?i=ts%2Cgo%2Cpy%2Cnodejs%2Cnestjs%2Creact%2Cnextjs%2Cvue%2Cpostgres%2Credis%2Cmongodb%2Caws%2Cazure%2Cterraform%2Cdocker%2Ckotlin%2Cswift%2Cgodot&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cgo%2Cpy%2Cnodejs%2Cnestjs%2Creact%2Cnextjs%2Cvue%2Cpostgres%2Credis%2Cmongodb%2Caws%2Cazure%2Cterraform%2Cdocker%2Ckotlin%2Cswift%2Cflutter%2Cgodot&theme=dark">
+    <img alt="TypeScript, Go, Python, Node.js, NestJS, React, Next.js, Vue, PostgreSQL, Redis, MongoDB, AWS, Azure, Terraform, Docker, Kotlin, Swift, Flutter, Godot" src="https://skillicons.dev/icons?i=ts%2Cgo%2Cpy%2Cnodejs%2Cnestjs%2Creact%2Cnextjs%2Cvue%2Cpostgres%2Credis%2Cmongodb%2Caws%2Cazure%2Cterraform%2Cdocker%2Ckotlin%2Cswift%2Cflutter%2Cgodot&theme=light">
   </picture>
 </p>
 

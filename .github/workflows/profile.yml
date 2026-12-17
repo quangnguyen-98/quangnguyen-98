@@ -35,6 +35,7 @@ jobs:
           BRANCH_NAME: output
           TIME_ZONE: Asia/Ho_Chi_Minh
           EXCLUDE: "HTML,CSS,PHP,C#,Agda,PowerShell,Batchfile,Java"
+          EXCLUDE_REPOS: "FinancialManagementWaveSoft,eCommerceProject,EVM-wallet-generator,otf-source-code,Autochat_discord,IMAP-Emails-Checker"
 
       - name: Generate the 3D contribution graph
         uses: yoshi389111/github-profile-3d-contrib@v0.9.3
