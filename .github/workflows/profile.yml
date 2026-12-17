@@ -29,16 +29,17 @@ jobs:
       - name: Generate the profile summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: output
           TIME_ZONE: Asia/Ho_Chi_Minh
+          EXCLUDE: "HTML,CSS,PHP,C#,Agda,PowerShell,Batchfile,Java"
 
       - name: Generate the 3D contribution graph
         uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
       - name: Publish to the output branch
