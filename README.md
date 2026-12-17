@@ -20,7 +20,6 @@
 | ✨ [**Ziastro**](https://underdesklabs.com/ziastro/) | A Zi Wei Dou Shu birth-chart app built with Flutter, TypeScript and Supabase. |
 | 🎪 [**Flingus Circus**](https://underdesklabs.com/flingus-circus/) | An arcade mobile game made with Godot, in release review for iOS and Android. |
 | 🎮 [**godot-play-game-services**](https://github.com/underdesklabs/godot-play-game-services) | An open-source Godot 4.x plugin for Google Play Games Services on Android. |
-| 🍎 [**mac-backup**](https://github.com/quangnguyen-98/mac-backup) | Three-step automated Mac setup: apps and tools, the Fish shell, then IDEs. |
 
 ## Latest from Gloam
 
